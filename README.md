@@ -45,15 +45,15 @@ This project addresses that gap by building a lightweight, register-level embedd
 ```
 ┌─────────────────────────────────────────────────────────┐
 │                                                         │
-│  [Potentiometer]  →  P0.24 (AD0.1)  →  [LPC1768 ADC]  │
-│                                              │           │
-│                                    Threshold Comparison  │
-│                                    (ADC < 2000 ?)        │
-│                                              │           │
-│                                        P2.0 (GPIO)       │
-│                                              │           │
-│                                         [Buzzer]         │
-│                                    (Active HIGH alert)   │
+│  [Potentiometer]  →  P0.24 (AD0.1)  →  [LPC1768 ADC]    │
+│                                              │          │
+│                                    Threshold Comparison │
+│                                    (ADC < 2000 ?)       │
+│                                              │          │
+│                                        P2.0 (GPIO)      │
+│                                              │          │
+│                                         [Buzzer]        │
+│                                    (Active HIGH alert)  │
 └─────────────────────────────────────────────────────────┘
 ```
 
