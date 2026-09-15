@@ -125,7 +125,7 @@ System Init (ADC + GPIO)
 
 ### 1. Build in Keil µVision5
 
-1. Open the project in Keil µVision5.
+1. Open a project in Keil µVision5.
 2. Set the target device to **LPC1768** with the LPC1700 DFP device pack.
 3. Build the project (`F7`) — this generates the `.hex` file in the output folder.
 
